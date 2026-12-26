@@ -1,0 +1,2452 @@
+{
+  "info": {
+    "name": "李泽湘双创特色班",
+    "shortName": "双创班",
+    "motto": "自主卓越,自驱有为",
+    "description": "李泽湘老师牵头、依托北京理工大学的小型高密度创新组织。首届特立2336班以机器人科创、项目课程、国际交流与青春服务为主线,逐步形成四届同堂的实践育人路径。",
+    "foundedYear": 2023,
+    "affiliation": "北京理工大学 × 李泽湘",
+    "heroPhoto": "/photos/hero-group.jpg",
+    "heroPhotoAlt": "李泽湘教授与双创班同学在 XbotPark 科创基地合照",
+    "founding": {
+      "reason": "让一部分学有余力、真正想做事的同学,提前进入真实的工程与产品世界:不为学分而学,而是为了做出真的东西而学。",
+      "background": "李泽湘教授三十年深耕机器人与硬科技领域,在 XbotPark 科创体系里探索出“课程—项目—孵化”一体的育人路径。学校希望把这套经过验证的经验引入校内,面向智能硬件时代培养创新人才。",
+      "affiliation": "依托北京理工大学,由李泽湘教授牵头设计培养方案;课程、项目与竞赛资源对接 XbotPark 科创体系与校内相关学院。"
+    }
+  },
+  "timeline": [
+    {
+      "id": "t-2023-founding",
+      "year": 2023,
+      "date": "2023.09",
+      "kind": "founding",
+      "title": "李泽湘双创特色班成立",
+      "summary": "第一届双创特色班组建。特色课程与项目制实习的完整路径从这一届开始跑通,小学期产出真实产品。",
+      "details": [
+        {
+          "label": "成立原因",
+          "text": "让一部分学有余力、真正想做事的同学,提前进入真实的工程与产品世界:不为学分而学,而是为了做出真的东西而学。"
+        },
+        {
+          "label": "成立背景",
+          "text": "李泽湘教授三十年深耕机器人与硬科技领域,在 XbotPark 科创体系里探索出“课程—项目—孵化”一体的育人路径。学校希望把这套经过验证的经验引入校内,面向智能硬件时代培养创新人才。"
+        },
+        {
+          "label": "依托体系",
+          "text": "依托北京理工大学,由李泽湘教授牵头设计培养方案;课程、项目与竞赛资源对接 XbotPark 科创体系与校内相关学院。"
+        }
+      ],
+      "tags": [
+        "起点",
+        "第一届"
+      ],
+      "photo": "/photos/hero-group.jpg"
+    },
+    {
+      "id": "t-2024-cohort",
+      "year": 2024,
+      "date": "2024.09",
+      "kind": "cohort",
+      "title": "24 级加入",
+      "summary": "第二年,24 级 44 名同学入学。此后两个学年,这一届同学在各类竞赛中累计收获 119 人次奖项。",
+      "tags": [
+        "24 级",
+        "44 人"
+      ]
+    },
+    {
+      "id": "t-2025-robocon-volleyball",
+      "year": 2025,
+      "date": "2025",
+      "kind": "award",
+      "title": "ROBOCON 排球赛道全国冠军",
+      "summary": "以双创班同学为主力的车队,夺得 2025 ROBOCON 排球赛道全国冠军。这是班级的第一个全国冠军。",
+      "tags": [
+        "ROBOCON",
+        "全国冠军"
+      ],
+      "photo": "/photos/robocon-volleyball-front.jpg"
+    },
+    {
+      "id": "t-2025-cohort",
+      "year": 2025,
+      "date": "2025.09",
+      "kind": "cohort",
+      "title": "25 级加入",
+      "summary": "25 级同学入学,班级进入三届同堂的阶段。",
+      "tags": [
+        "25 级"
+      ]
+    },
+    {
+      "id": "t-2026-robocon",
+      "year": 2026,
+      "date": "2026.07",
+      "kind": "award",
+      "title": "ROBOCON 排球季军 · 四足一等奖",
+      "summary": "第二十五届 ROBOCON:沙排之王赛道获国家级一等奖,并获赛事精英奖季军与评委特别奖;仿生足式(四足)赛道获国家级一等奖与国家级三等奖。",
+      "tags": [
+        "ROBOCON",
+        "国家一等奖",
+        "季军"
+      ],
+      "photo": "/photos/robocon-robots-display.jpg"
+    },
+    {
+      "id": "t-2026-cohort",
+      "year": 2026,
+      "date": "2026.09",
+      "kind": "cohort",
+      "title": "26 级加入",
+      "summary": "26 级同学入学。四届同堂,梯队完整。",
+      "tags": [
+        "26 级"
+      ]
+    }
+  ],
+  "professors": [
+    {
+      "id": "prof-1",
+      "name": "李泽湘",
+      "title": "双创班发起人 · XbotPark 科创基地发起人",
+      "quote": "真正的创新人才不是课堂里教出来的,是在真实项目里长出来的。把问题选对,把资源给够,剩下的交给学生。",
+      "avatar": "",
+      "placeholder": true
+    },
+    {
+      "id": "prof-2",
+      "name": "双创班班主任",
+      "title": "班主任 · 指导教师",
+      "quote": "这帮孩子最大的特点是自驱:自己找方向、自己组队、自己把东西做出来。我们要做的只是别挡路。",
+      "avatar": "",
+      "placeholder": true
+    }
+  ],
+  "featuredStudents": [
+    {
+      "id": "fs-liu-kaining",
+      "name": "刘凯宁",
+      "cohort": "23 级",
+      "title": "深圳科创学院创业 · 已获天使轮",
+      "story": "第一届学长。从双创班走出后进入深圳科创学院创业,项目已完成天使轮融资。",
+      "photo": ""
+    }
+  ],
+  "teamHonors": [
+    {
+      "id": "th-1",
+      "year": 2025,
+      "title": "ROBOCON 排球赛道",
+      "result": "全国冠军",
+      "level": "national",
+      "note": "以双创班同学为主力的车队夺得 2025 ROBOCON 排球赛道全国冠军。"
+    },
+    {
+      "id": "th-2",
+      "year": 2026,
+      "title": "第二十五届 ROBOCON · 沙排之王赛道",
+      "result": "国家级一等奖 · 赛事精英奖季军 · 评委特别奖",
+      "level": "national",
+      "note": "双车协作、全自动对抗,以双创班同学为骨干的车队完成卫冕级表现。",
+      "cover": "/photos/robocon-volleyball-team.jpg"
+    },
+    {
+      "id": "th-3",
+      "year": 2026,
+      "title": "第二十五届 ROBOCON · 仿生足式赛道",
+      "result": "国家级一等奖 · 国家级三等奖",
+      "level": "national",
+      "note": "四足机器人在复杂地形自主通过,双获奖。",
+      "cover": "/photos/robocon-quad-match.webp"
+    },
+    {
+      "id": "th-4",
+      "year": 2026,
+      "title": "RoboMaster 2026 机甲大师超级对抗赛",
+      "result": "分区赛一等奖 · 全国赛一等奖",
+      "level": "national",
+      "note": "23级陈志鸿任队长、杨锐翔任副队长、24级刘致远任视觉组长。串联腿步兵机器人可实现全地形翻倒起身自救,拥有大跳上 400mm 高地的越障能力,并可快速进行小陀螺平动。",
+      "cover": "/photos/rm-2026-series-leg-robot.webp"
+    },
+    {
+      "id": "th-5",
+      "year": 2025,
+      "title": "中国大学生飞行器设计创新大赛",
+      "result": "国家级一等奖",
+      "level": "national"
+    },
+    {
+      "id": "th-6",
+      "year": 2025,
+      "title": "CIC“悟空杯”量子计算大赛 · 量子创新赛道",
+      "result": "国家级一等奖",
+      "level": "national",
+      "note": "谭雯心、王玎、周明泽、杨昊诚四位同学获国家级一等奖。"
+    },
+    {
+      "id": "th-7",
+      "year": 2025,
+      "title": "第十九届挑战杯“人工智能+”挑战赛道",
+      "result": "国家级二等奖",
+      "level": "national"
+    },
+    {
+      "id": "th-8",
+      "year": 2025,
+      "title": "中国汽车工程学会巴哈大赛",
+      "result": "总成绩亚军(本科) · 操控性第一名(电动)",
+      "level": "national",
+      "note": "唐翊畅同学作为车组成员参赛。"
+    },
+    {
+      "id": "th-9",
+      "year": 2026,
+      "title": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "M 奖 ×3 · H 奖 ×8",
+      "level": "international"
+    },
+    {
+      "id": "th-10",
+      "year": 2026,
+      "title": "“青创北京”北京市大学生创新创业大赛",
+      "result": "省部级二等奖 · 省部级三等奖 ×12",
+      "level": "provincial"
+    },
+    {
+      "id": "th-11",
+      "year": 2025,
+      "title": "RoboMaster 2025 机甲大师超级对抗赛",
+      "result": "步兵机器人竞技奖国家级三等奖 · 团体奖国家级三等奖",
+      "level": "national"
+    },
+    {
+      "id": "th-12",
+      "year": 2024,
+      "title": "RoboMaster 2024 机甲大师超级对抗赛",
+      "result": "步兵机器人竞技奖国家级一等奖 · 团体奖国家级一等奖",
+      "level": "national",
+      "cover": "/photos/rm-2024-parallel-leg-robot.jpg"
+    }
+  ],
+  "individualHonors": [
+    {
+      "name": "马旭泓",
+      "award": "首都高等学校乒乓球团体锦标赛",
+      "result": "团体第三名",
+      "level": "provincial",
+      "year": 2025
+    },
+    {
+      "name": "索钰书",
+      "award": "首都高校田径运动会女子甲组 4×100 米",
+      "result": "第八名",
+      "level": "provincial",
+      "year": 2025
+    },
+    {
+      "name": "胡晓天",
+      "award": "首都高校手球超级联赛男子甲组",
+      "result": "第六名",
+      "level": "provincial",
+      "year": 2025
+    },
+    {
+      "name": "胡晓天",
+      "award": "首都高校手球超级联赛男子甲组",
+      "result": "第七名",
+      "level": "provincial",
+      "year": 2025
+    },
+    {
+      "name": "贾羽菲",
+      "award": "北京理工大学女子足球队",
+      "result": "队长",
+      "level": "school",
+      "year": 2025
+    },
+    {
+      "name": "武冠男",
+      "award": "ROBOCON全国大学生机器人大赛(仿生足式)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "武冠男",
+      "award": "ROBOCON全国大学生机器人大赛(仿生足式)",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "王河欢",
+      "award": "ROBOCON全国大学生机器人大赛(沙排之王)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "王河欢",
+      "award": "“青创北京”北京市大学生创新创业大赛",
+      "result": "省部级三等奖",
+      "level": "provincial",
+      "year": 2026
+    },
+    {
+      "name": "杨昊诚",
+      "award": "ROBOCON全国大学生机器人大赛(沙排之王)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "杨昊诚",
+      "award": "北京理工大学数学建模校赛",
+      "result": "校级一等奖",
+      "level": "school",
+      "year": 2025
+    },
+    {
+      "name": "杨昊诚",
+      "award": "全国大学生集成电路创新创业大赛",
+      "result": "省部级三等奖",
+      "level": "provincial",
+      "year": 2025
+    },
+    {
+      "name": "杨昊诚",
+      "award": "第十九届挑战杯“人工智能+”挑战赛道",
+      "result": "国家级二等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "杨昊诚",
+      "award": "CIC“悟空杯”量子计算大赛 · 量子创新赛道",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "杨昊诚",
+      "award": "第四届CCF量子计算编程挑战赛 · 高校赛道",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "杨昊诚",
+      "award": "“青创北京”北京市大学生创新创业大赛",
+      "result": "省部级三等奖",
+      "level": "provincial",
+      "year": 2026
+    },
+    {
+      "name": "淳冠华",
+      "award": "ROBOCON全国大学生机器人大赛(沙排之王)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "淳冠华",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "M奖",
+      "level": "international",
+      "year": 2026
+    },
+    {
+      "name": "淳冠华",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "H奖",
+      "level": "international",
+      "year": 2026
+    },
+    {
+      "name": "淳冠华",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "H奖",
+      "level": "international",
+      "year": 2025
+    },
+    {
+      "name": "淳冠华",
+      "award": "全国大学生数学竞赛",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "淳冠华",
+      "award": "北京理工大学“明理杯”新生数学竞赛",
+      "result": "校级一等奖",
+      "level": "school",
+      "year": 2024
+    },
+    {
+      "name": "淳冠华",
+      "award": "北京理工大学“博约杯”新生物理竞赛",
+      "result": "校级三等奖",
+      "level": "school",
+      "year": 2024
+    },
+    {
+      "name": "淳冠华",
+      "award": "北京理工大学微积分校赛",
+      "result": "校级二等奖",
+      "level": "school",
+      "year": 2024
+    },
+    {
+      "name": "淳冠华",
+      "award": "“青创北京”北京市大学生创新创业大赛",
+      "result": "省部级三等奖",
+      "level": "provincial",
+      "year": 2026
+    },
+    {
+      "name": "周明泽",
+      "award": "ROBOCON全国大学生机器人大赛(仿生足式)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "周明泽",
+      "award": "ROBOCON全国大学生机器人大赛(仿生足式)",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "周明泽",
+      "award": "CIC“悟空杯”量子计算大赛 · 量子创新赛道",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "周明泽",
+      "award": "第四届CCF量子计算编程挑战赛 · 高校赛道",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "蒋子瑜",
+      "award": "北京理工大学“博约杯”新生物理竞赛",
+      "result": "校级三等奖",
+      "level": "school",
+      "year": 2024
+    },
+    {
+      "name": "蒋子瑜",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "H奖",
+      "level": "international",
+      "year": 2026
+    },
+    {
+      "name": "杨沛霖",
+      "award": "全国大学生数学竞赛",
+      "result": "省部级三等奖",
+      "level": "provincial",
+      "year": 2025
+    },
+    {
+      "name": "杨沛霖",
+      "award": "青创北京2026年挑战杯首都大学生创业计划竞赛主赛道",
+      "result": "省部级二等奖",
+      "level": "provincial",
+      "year": 2026
+    },
+    {
+      "name": "王瑶程",
+      "award": "第二十五届RoboMaster2026机甲大师超级对抗赛(英雄机器人组)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "王瑶程",
+      "award": "第二十五届RoboMaster2026机甲大师超级对抗赛·区域赛(北部赛区)",
+      "result": "省部级一等奖",
+      "level": "provincial",
+      "year": 2026
+    },
+    {
+      "name": "杨朗",
+      "award": "ROBOCON全国大学生机器人大赛(沙排之王)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "杨朗",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "H奖",
+      "level": "international",
+      "year": 2026
+    },
+    {
+      "name": "杨朗",
+      "award": "第十六届MatherCup数学应用挑战赛",
+      "result": "国家级二等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "杨朗",
+      "award": "北京理工大学微积分校赛",
+      "result": "校级三等奖",
+      "level": "school",
+      "year": 2024
+    },
+    {
+      "name": "杨朗",
+      "award": "北京理工大学“明理杯”新生数学竞赛",
+      "result": "校级三等奖",
+      "level": "school",
+      "year": 2024
+    },
+    {
+      "name": "杨朗",
+      "award": "“青创北京”北京市大学生创新创业大赛",
+      "result": "省部级三等奖",
+      "level": "provincial",
+      "year": 2026
+    },
+    {
+      "name": "谭雯心",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "H奖",
+      "level": "international",
+      "year": 2026
+    },
+    {
+      "name": "谭雯心",
+      "award": "第十九届挑战杯“人工智能+”挑战赛道",
+      "result": "国家级二等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "谭雯心",
+      "award": "第三十九届全国青少年科技创新大赛",
+      "result": "国家级专项奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "谭雯心",
+      "award": "CIC“悟空杯”量子计算大赛 · 量子创新赛道",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "谭雯心",
+      "award": "第四届CCF量子计算编程挑战赛 · 高校赛道",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "谭雯心",
+      "award": "第十六届MatherCup数学应用挑战赛",
+      "result": "国家级二等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "谭雯心",
+      "award": "“挑战杯”2025首都大学生课外学术科技作品竞赛",
+      "result": "省部级一等奖",
+      "level": "provincial",
+      "year": 2025
+    },
+    {
+      "name": "谭雯心",
+      "award": "第二十二届世纪杯学生课外学术科技作品竞赛",
+      "result": "校级一等奖",
+      "level": "school",
+      "year": 2025
+    },
+    {
+      "name": "谭雯心",
+      "award": "“青创北京”北京市大学生创新创业大赛",
+      "result": "省部级三等奖",
+      "level": "provincial",
+      "year": 2026
+    },
+    {
+      "name": "谭雯心",
+      "award": "ROBOCON全国大学生机器人大赛(沙排之王)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "王玎",
+      "award": "ROBOCON全国大学生机器人大赛(沙排之王)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "王玎",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "M奖",
+      "level": "international",
+      "year": 2026
+    },
+    {
+      "name": "王玎",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "H奖",
+      "level": "international",
+      "year": 2026
+    },
+    {
+      "name": "王玎",
+      "award": "第十九届“挑战杯”全国大学生课外学术科技作品竞赛“人工智能+”挑战赛",
+      "result": "国家级二等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "王玎",
+      "award": "全国大学生数学建模大赛",
+      "result": "国家级二等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "王玎",
+      "award": "CIC“悟空杯”量子计算大赛 · 量子创新赛道",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "王玎",
+      "award": "第四届CCF量子计算编程挑战赛 · 高校赛道",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "王玎",
+      "award": "第39届全国青少年科技创新大赛",
+      "result": "国家级专项奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "王玎",
+      "award": "“青创北京”北京市大学生创新创业大赛",
+      "result": "省部级三等奖",
+      "level": "provincial",
+      "year": 2026
+    },
+    {
+      "name": "王玎",
+      "award": "2025年北京理工大学数学建模校赛",
+      "result": "校级一等奖",
+      "level": "school",
+      "year": 2025
+    },
+    {
+      "name": "王玎",
+      "award": "第二十二届“世纪杯”学生课外学术科技作品竞赛",
+      "result": "校级三等奖",
+      "level": "school",
+      "year": 2025
+    },
+    {
+      "name": "王玎",
+      "award": "北京理工大学“明理杯”新生数学竞赛",
+      "result": "校级三等奖",
+      "level": "school",
+      "year": 2024
+    },
+    {
+      "name": "王玎",
+      "award": "北京理工大学“博约杯”新生物理竞赛",
+      "result": "校级三等奖",
+      "level": "school",
+      "year": 2024
+    },
+    {
+      "name": "冯圣爽",
+      "award": "北京理工大学追梦杯校内赛",
+      "result": "校级一等奖",
+      "level": "school",
+      "year": 2025
+    },
+    {
+      "name": "冯圣爽",
+      "award": "第二十五届RoboMaster2026机甲大师超级对抗赛(英雄机器人组)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "冯圣爽",
+      "award": "第二十五届RoboMaster2026机甲大师超级对抗赛·区域赛(北部赛区)",
+      "result": "省部级一等奖",
+      "level": "provincial",
+      "year": 2026
+    },
+    {
+      "name": "冯圣爽",
+      "award": "第二十二届世纪杯学生课外学术科技作品竞赛",
+      "result": "校级三等奖",
+      "level": "school",
+      "year": 2025
+    },
+    {
+      "name": "孟珂瑶",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "H奖",
+      "level": "international",
+      "year": 2026
+    },
+    {
+      "name": "孟珂瑶",
+      "award": "第十六届MatherCup数学应用挑战赛",
+      "result": "国家级二等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "孟珂瑶",
+      "award": "“青创北京”北京市大学生创新创业大赛",
+      "result": "省部级三等奖",
+      "level": "provincial",
+      "year": 2026
+    },
+    {
+      "name": "陈俊珲",
+      "award": "全国大学生数学竞赛",
+      "result": "省部级二等奖",
+      "level": "provincial",
+      "year": 2025
+    },
+    {
+      "name": "陈俊珲",
+      "award": "全国大学生英语竞赛",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "陈俊珲",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "H奖",
+      "level": "international",
+      "year": 2026
+    },
+    {
+      "name": "陈俊珲",
+      "award": "“青创北京”北京市大学生创新创业大赛",
+      "result": "省部级三等奖",
+      "level": "provincial",
+      "year": 2026
+    },
+    {
+      "name": "刘兵彬",
+      "award": "“青创北京”北京市大学生创新创业大赛",
+      "result": "省部级三等奖",
+      "level": "provincial",
+      "year": 2026
+    },
+    {
+      "name": "刘兵彬",
+      "award": "ROBOCON全国大学生机器人大赛(沙排之王)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "曾姜彧",
+      "award": "ROBOCON全国大学生机器人大赛(仿生足式)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "曾姜彧",
+      "award": "ROBOCON全国大学生机器人大赛(仿生足式)",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "何雨铮",
+      "award": "全国大学生英语竞赛",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "陈子凡",
+      "award": "全国大学生数学竞赛",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "徐子皓",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "H奖",
+      "level": "international",
+      "year": 2026
+    },
+    {
+      "name": "徐子皓",
+      "award": "北京理工大学数学建模校赛",
+      "result": "校级三等奖",
+      "level": "school",
+      "year": 2025
+    },
+    {
+      "name": "王正阳",
+      "award": "全国大学生数学竞赛",
+      "result": "国家级二等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "王正阳",
+      "award": "全国部分地区大学生物理竞赛",
+      "result": "省部级二等奖",
+      "level": "provincial",
+      "year": 2025
+    },
+    {
+      "name": "王正阳",
+      "award": "第二十二届世纪杯学生课外学术科技作品竞赛",
+      "result": "校级三等奖",
+      "level": "school",
+      "year": 2025
+    },
+    {
+      "name": "王正阳",
+      "award": "北京理工大学“博约杯”新生物理竞赛",
+      "result": "校级一等奖",
+      "level": "school",
+      "year": 2024
+    },
+    {
+      "name": "王正阳",
+      "award": "全国大学生英语竞赛",
+      "result": "国家级二等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "王正阳",
+      "award": "北京理工大学第八届中国近现代史纲要微课大赛",
+      "result": "校级三等奖",
+      "level": "school",
+      "year": 2025
+    },
+    {
+      "name": "王正阳",
+      "award": "特立书院第十届运动会海底捞月项目",
+      "result": "校级一等奖",
+      "level": "school",
+      "year": 2026
+    },
+    {
+      "name": "王正阳",
+      "award": "北京理工大学第十届运动会海底捞月项目",
+      "result": "校级二等奖",
+      "level": "school",
+      "year": 2026
+    },
+    {
+      "name": "王正阳",
+      "award": "北京理工大学2025—2026年度五四评优",
+      "result": "优秀团员",
+      "level": "school",
+      "year": 2026
+    },
+    {
+      "name": "李邦宁",
+      "award": "中国大学生飞行器设计创新大赛",
+      "result": "总决赛冠军",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "代鹏豪",
+      "award": "全国大学生英语竞赛",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "代鹏豪",
+      "award": "全国大学生英语竞赛",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "代鹏豪",
+      "award": "ROBOCON全国大学生机器人大赛(仿生足式)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "代鹏豪",
+      "award": "ROBOCON全国大学生机器人大赛(仿生足式)",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "毛嘉宜",
+      "award": "ROBOCON全国大学生机器人大赛(仿生足式)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "毛嘉宜",
+      "award": "ROBOCON全国大学生机器人大赛(仿生足式)",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "马光旭",
+      "award": "中国大学生飞行器设计创新大赛",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "马光旭",
+      "award": "第二十二届世纪杯学生课外学术科技作品竞赛",
+      "result": "校级一等奖",
+      "level": "school",
+      "year": 2025
+    },
+    {
+      "name": "马光旭",
+      "award": "北京理工大学电子设计竞赛",
+      "result": "校级三等奖",
+      "level": "school",
+      "year": 2025
+    },
+    {
+      "name": "马光旭",
+      "award": "北京理工大学第十六届结构设计大赛(兴趣赛道)",
+      "result": "校级一等奖",
+      "level": "school",
+      "year": 2025
+    },
+    {
+      "name": "余鑫宇",
+      "award": "北京理工大学“明理杯”新生数学竞赛",
+      "result": "校级二等奖",
+      "level": "school",
+      "year": 2024
+    },
+    {
+      "name": "余鑫宇",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "H奖",
+      "level": "international",
+      "year": 2026
+    },
+    {
+      "name": "余鑫宇",
+      "award": "北京理工大学微积分校赛",
+      "result": "校级二等奖",
+      "level": "school",
+      "year": 2024
+    },
+    {
+      "name": "李奕潼",
+      "award": "全国大学生英语竞赛",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "李奕潼",
+      "award": "全国大学生英语竞赛",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "曾思仪",
+      "award": "ROBOCON全国大学生机器人大赛(沙排之王)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "曾思仪",
+      "award": "“青创北京”北京市大学生创新创业大赛",
+      "result": "省部级三等奖",
+      "level": "provincial",
+      "year": 2026
+    },
+    {
+      "name": "范悦庭",
+      "award": "ROBOCON全国大学生机器人大赛(沙排之王)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "范悦庭",
+      "award": "“青创北京”北京市大学生创新创业大赛",
+      "result": "省部级三等奖",
+      "level": "provincial",
+      "year": 2026
+    },
+    {
+      "name": "华敏懿",
+      "award": "ROBOCON全国大学生机器人大赛(仿生足式)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "华敏懿",
+      "award": "ROBOCON全国大学生机器人大赛(仿生足式)",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "唐翊畅",
+      "award": "2025中国汽车工程学会巴哈大赛操控性第一名(电动)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "唐翊畅",
+      "award": "2025中国汽车工程学会巴哈大赛总成绩亚军(本科)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "赵英翔",
+      "award": "“挑战杯”2025首都大学生课外学术科技作品竞赛",
+      "result": "省部级一等奖",
+      "level": "provincial",
+      "year": 2025
+    },
+    {
+      "name": "张睿祺",
+      "award": "ROBOCON全国大学生机器人大赛(沙排之王)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "张睿祺",
+      "award": "“青创北京”北京市大学生创新创业大赛",
+      "result": "省部级三等奖",
+      "level": "provincial",
+      "year": 2026
+    },
+    {
+      "name": "张睿祺",
+      "award": "北京理工大学“博约杯”新生物理竞赛",
+      "result": "校级三等奖",
+      "level": "school",
+      "year": 2024
+    },
+    {
+      "name": "刘致远",
+      "award": "全国大学生数学建模大赛",
+      "result": "国家级二等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "刘致远",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "M奖",
+      "level": "international",
+      "year": 2026
+    },
+    {
+      "name": "刘致远",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "H奖",
+      "level": "international",
+      "year": 2026
+    },
+    {
+      "name": "刘致远",
+      "award": "2025年第六届MathorCup数学应用挑战赛",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "刘致远",
+      "award": "“青创北京”北京大学生创新创业大赛",
+      "result": "省部级二等奖",
+      "level": "provincial",
+      "year": 2026
+    },
+    {
+      "name": "刘致远",
+      "award": "2025年北京理工大学数学建模校赛",
+      "result": "校级一等奖",
+      "level": "school",
+      "year": 2025
+    },
+    {
+      "name": "刘致远",
+      "award": "第二十四届RoboMaster 2025机甲大师超级对抗赛区域赛",
+      "result": "国家级二等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "刘致远",
+      "award": "第二十五届RoboMaster 2026机甲大师超级对抗赛(步兵机器人组)",
+      "result": "国家级二等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "刘致远",
+      "award": "第二十五届RoboMaster 2026机甲大师超级对抗赛(英雄机器人组)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "刘致远",
+      "award": "第二十五届RoboMaster 2026机甲大师超级对抗赛联盟赛",
+      "result": "省部级一等奖",
+      "level": "provincial",
+      "year": 2026
+    },
+    {
+      "name": "刘致远",
+      "award": "2024—2025学年度本科生国家奖学金",
+      "result": "国家奖学金",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "李豪杰",
+      "award": "北京节能减排工程实践",
+      "result": "省部级一等奖",
+      "level": "provincial",
+      "year": 2026
+    },
+    {
+      "name": "甘俊洁",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "H奖",
+      "level": "international",
+      "year": 2026
+    },
+    {
+      "name": "甘俊洁",
+      "award": "码蹄杯",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "甘俊洁",
+      "award": "云理科学科普与科幻宣讲大赛",
+      "result": "校级二等奖",
+      "level": "school",
+      "year": 2026
+    },
+    {
+      "name": "喻恩达",
+      "award": "ROBOCON全国大学生机器人大赛(仿生足式)",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "喻恩达",
+      "award": "ROBOCON全国大学生机器人大赛(仿生足式)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "高添秀",
+      "award": "无人机场景应用挑战赛线下实机赛",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "张晋恒",
+      "award": "2026北京理工大学数学竞赛",
+      "result": "校级三等奖",
+      "level": "school",
+      "year": 2026
+    },
+    {
+      "name": "张晋恒",
+      "award": "北京理工大学第三届科技文物数字建模仿真大赛",
+      "result": "校级二等奖",
+      "level": "school",
+      "year": 2026
+    },
+    {
+      "name": "张晋恒",
+      "award": "北京理工大学明理杯新生数学竞赛",
+      "result": "校级三等奖",
+      "level": "school",
+      "year": 2025
+    },
+    {
+      "name": "张晋恒",
+      "award": "北京理工大学博约杯新生物理竞赛",
+      "result": "校级三等奖",
+      "level": "school",
+      "year": 2025
+    },
+    {
+      "name": "唐子涵",
+      "award": "大学生工程实践与创新能力大赛(工创赛)",
+      "result": "校级二等奖",
+      "level": "school",
+      "year": 2026
+    },
+    {
+      "name": "孙妍萌",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "S奖",
+      "level": "international",
+      "year": 2026
+    },
+    {
+      "name": "孙妍萌",
+      "award": "ROBOCON全国大学生机器人大赛(仿生足式)",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "黄鹭洋",
+      "award": "北京理工大学明理杯新生数学竞赛",
+      "result": "校级三等奖",
+      "level": "school",
+      "year": 2025
+    },
+    {
+      "name": "黄鹭洋",
+      "award": "北京理工大学博约杯新生物理竞赛",
+      "result": "校级三等奖",
+      "level": "school",
+      "year": 2025
+    },
+    {
+      "name": "黄鹭洋",
+      "award": "2026北京理工大学数学竞赛",
+      "result": "校级三等奖",
+      "level": "school",
+      "year": 2026
+    },
+    {
+      "name": "丁上智",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "H奖",
+      "level": "international",
+      "year": 2026
+    },
+    {
+      "name": "丁上智",
+      "award": "北京理工大学明理杯新生数学竞赛",
+      "result": "校级一等奖",
+      "level": "school",
+      "year": 2025
+    },
+    {
+      "name": "丁上智",
+      "award": "北京理工大学数学竞赛",
+      "result": "校级二等奖",
+      "level": "school",
+      "year": 2026
+    },
+    {
+      "name": "丁上智",
+      "award": "北京理工大学数学建模大赛",
+      "result": "校级三等奖",
+      "level": "school",
+      "year": 2026
+    },
+    {
+      "name": "任羿兮",
+      "award": "ROBOCON全国大学生机器人大赛(沙排之王)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "邹昆霖",
+      "award": "北京理工大学追梦杯校内赛",
+      "result": "校级一等奖",
+      "level": "school",
+      "year": 2026
+    },
+    {
+      "name": "潘炫宇",
+      "award": "ROBOCON全国大学生机器人大赛(沙排之王)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "陆文博",
+      "award": "ROBOCON全国大学生机器人大赛(沙排之王)",
+      "result": "国家级一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "俞李航",
+      "award": "北京理工大学数学建模大赛",
+      "result": "校级三等奖",
+      "level": "school",
+      "year": 2026
+    },
+    {
+      "name": "俞李航",
+      "award": "北京理工大学数学建模大赛",
+      "result": "校级三等奖",
+      "level": "school",
+      "year": 2025
+    },
+    {
+      "name": "董思言",
+      "award": "2026英语世界杯全国大学生英语词汇大赛",
+      "result": "国家级二等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "王玺淳",
+      "award": "全国大学生统计建模竞赛",
+      "result": "国家级二等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "王玺淳",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "H奖",
+      "level": "international",
+      "year": 2025
+    },
+    {
+      "name": "王玺淳",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "M奖",
+      "level": "international",
+      "year": 2025
+    },
+    {
+      "name": "王玺淳",
+      "award": "全国大学生数学建模竞赛",
+      "result": "国家级二等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "王玺淳",
+      "award": "全国大学生物理实验竞赛",
+      "result": "国家级二等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "王玺淳",
+      "award": "全国大学生数学竞赛",
+      "result": "一等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "王玺淳",
+      "award": "全国部分地区大学生物理竞赛",
+      "result": "一等奖",
+      "level": "provincial",
+      "year": 2025
+    },
+    {
+      "name": "王玺淳",
+      "award": "本科生国家奖学金",
+      "result": "获奖",
+      "level": "national",
+      "year": 2024
+    },
+    {
+      "name": "王玺淳",
+      "award": "本科生国家奖学金",
+      "result": "获奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "贾羽菲",
+      "award": "国际基因工程大赛(iGEM)",
+      "result": "国际金奖",
+      "level": "international",
+      "year": 2025
+    },
+    {
+      "name": "贾羽菲",
+      "award": "中国汽车工程学会巴哈大赛",
+      "result": "国家级二等奖",
+      "level": "national",
+      "year": 2024
+    },
+    {
+      "name": "索钰书",
+      "award": "全国大学生英语竞赛",
+      "result": "二等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "索钰书",
+      "award": "挑战杯青聚AI赛道",
+      "result": "北京市一等奖",
+      "level": "provincial",
+      "year": 2025
+    },
+    {
+      "name": "索钰书",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "M奖",
+      "level": "international",
+      "year": 2025
+    },
+    {
+      "name": "刘羽辰",
+      "award": "全国大学生英语竞赛",
+      "result": "三等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "刘羽辰",
+      "award": "全国大学生物理实验竞赛",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "刘羽辰",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "H奖",
+      "level": "international",
+      "year": 2025
+    },
+    {
+      "name": "刘羽辰",
+      "award": "亚太地区大学生数学建模竞赛",
+      "result": "二等奖",
+      "level": "international",
+      "year": 2024
+    },
+    {
+      "name": "刘羽辰",
+      "award": "北京市大学生物理实验竞赛",
+      "result": "三等奖",
+      "level": "provincial",
+      "year": 2025
+    },
+    {
+      "name": "刘羽辰",
+      "award": "挑战杯青聚AI赛道",
+      "result": "北京市一等奖",
+      "level": "provincial",
+      "year": 2025
+    },
+    {
+      "name": "周哲昊",
+      "award": "全国大学生节能减排竞赛",
+      "result": "国家级三等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "周哲昊",
+      "award": "天梯赛团体程序设计竞赛",
+      "result": "国家级二等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "周哲昊",
+      "award": "京彩大创",
+      "result": "北京市一等奖",
+      "level": "provincial",
+      "year": 2025
+    },
+    {
+      "name": "周哲昊",
+      "award": "全国大学生数学竞赛",
+      "result": "一等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "周哲昊",
+      "award": "全国大学生数学竞赛",
+      "result": "二等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "周哲昊",
+      "award": "迪文奖学金",
+      "result": "获奖",
+      "level": "school",
+      "year": 2025
+    },
+    {
+      "name": "陈晋加",
+      "award": "京彩大创",
+      "result": "北京市三等奖",
+      "level": "provincial",
+      "year": 2025
+    },
+    {
+      "name": "陈晋加",
+      "award": "迪文奖学金",
+      "result": "获奖",
+      "level": "school",
+      "year": 2025
+    },
+    {
+      "name": "陈晋加",
+      "award": "全国大学生数学竞赛",
+      "result": "一等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "陈晋加",
+      "award": "全国部分地区大学生物理竞赛",
+      "result": "二等奖",
+      "level": "provincial",
+      "year": 2025
+    },
+    {
+      "name": "张馨予",
+      "award": "挑战杯青聚AI赛道",
+      "result": "北京市一等奖",
+      "level": "provincial",
+      "year": 2025
+    },
+    {
+      "name": "张馨予",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "H奖",
+      "level": "international",
+      "year": 2025
+    },
+    {
+      "name": "谭欣妍",
+      "award": "挑战杯青聚AI赛道",
+      "result": "北京市一等奖",
+      "level": "provincial",
+      "year": 2025
+    },
+    {
+      "name": "陈勇吉",
+      "award": "美国大学生数学建模竞赛(MCM/ICM)",
+      "result": "H奖",
+      "level": "international",
+      "year": 2025
+    },
+    {
+      "name": "王本呈",
+      "award": "全国大学生英语竞赛",
+      "result": "三等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "王本呈",
+      "award": "蔚来杯中国大学生无人驾驶方程式大赛",
+      "result": "全国二等奖",
+      "level": "national",
+      "year": 2024
+    },
+    {
+      "name": "秦承浩",
+      "award": "全国大学生英语竞赛",
+      "result": "三等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "马旭泓",
+      "award": "全国大学生英语竞赛",
+      "result": "三等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "马旭泓",
+      "award": "全国大学生英语翻译竞赛",
+      "result": "三等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "阚琰博",
+      "award": "全国大学生数学竞赛",
+      "result": "二等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "阚琰博",
+      "award": "全国部分地区大学生物理竞赛",
+      "result": "三等奖",
+      "level": "provincial",
+      "year": 2025
+    },
+    {
+      "name": "谭阳",
+      "award": "中国大学生无人驾驶方程式大赛",
+      "result": "八字绕环全国第二名",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "谭阳",
+      "award": "中国大学生无人驾驶方程式大赛",
+      "result": "赛车设计全国第一名",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "谭阳",
+      "award": "中国大学生无人驾驶方程式大赛",
+      "result": "全国二等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "陈鑫磊",
+      "award": "全国部分地区大学生物理竞赛",
+      "result": "二等奖",
+      "level": "provincial",
+      "year": 2025
+    },
+    {
+      "name": "陈志鸿",
+      "award": "全国大学生机器人大赛 RoboMaster 机甲大师高校联盟赛(步兵对抗赛)",
+      "result": "机器人竞技奖三等奖",
+      "level": "national",
+      "year": 2024
+    },
+    {
+      "name": "陈志鸿",
+      "award": "全国大学生机器人大赛 RoboMaster 机甲大师超级对抗赛·全国赛",
+      "result": "一等奖",
+      "level": "national",
+      "year": 2024
+    },
+    {
+      "name": "陈志鸿",
+      "award": "全国大学生机器人大赛 RoboMaster 机甲大师超级对抗赛·区域赛(中部赛区)",
+      "result": "一等奖",
+      "level": "national",
+      "year": 2024
+    },
+    {
+      "name": "陈志鸿",
+      "award": "全国大学生机器人大赛 RoboMaster 机甲大师超级对抗赛·全国赛",
+      "result": "三等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "陈志鸿",
+      "award": "全国大学生机器人大赛 RoboMaster 机甲大师超级对抗赛·区域赛(东部赛区)",
+      "result": "二等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "陈志鸿",
+      "award": "全国大学生机器人大赛 RoboMaster 机甲大师超级对抗赛(英雄机器人组)",
+      "result": "机器人竞技奖三等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "陈志鸿",
+      "award": "全国大学生机器人大赛 RoboMaster 机甲大师高校联盟赛(辽宁站)",
+      "result": "3V3 对抗赛甲级队伍三等奖",
+      "level": "national",
+      "year": 2025
+    },
+    {
+      "name": "陈志鸿",
+      "award": "全国大学生机器人大赛 RoboMaster 机甲大师超级对抗赛·全国赛",
+      "result": "一等奖",
+      "level": "national",
+      "year": 2026
+    },
+    {
+      "name": "陈志鸿",
+      "award": "全国大学生机器人大赛 RoboMaster 机甲大师高校联盟赛(山东站)",
+      "result": "3V3 对抗赛甲级队伍一等奖",
+      "level": "national",
+      "year": 2026
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "name": "沙排之王排球机器人",
+      "tagline": "第二十五届 ROBOCON · 沙排之王赛道",
+      "year": 2026,
+      "description": "沙滩排球场上全自动对抗:发球、接球、走位全部自主完成,不允许遥控。双车协作,进攻与防守分工明确,视觉识别加全自动控制。",
+      "result": "国家级一等奖 · 赛事精英奖季军 · 评委特别奖",
+      "cover": "/photos/robocon-volleyball-front.jpg",
+      "tags": [
+        "视觉识别",
+        "全自动控制",
+        "双车协作"
+      ]
+    },
+    {
+      "id": "proj-2",
+      "name": "仿生足式机器人",
+      "tagline": "第二十五届 ROBOCON · 仿生足式赛道",
+      "year": 2026,
+      "description": "四足构型与步态控制,足式机器人在复杂地形上自主完成通过任务。",
+      "result": "国家级一等奖 · 国家级三等奖",
+      "cover": "/photos/robocon-quad-match.webp",
+      "tags": [
+        "四足构型",
+        "步态控制"
+      ]
+    },
+    {
+      "id": "proj-3",
+      "name": "RoboMaster 步兵机器人",
+      "tagline": "RoboMaster 机甲大师超级对抗赛 · 2024-2026 三赛季迭代",
+      "year": 2026,
+      "description": "2026 赛季串联腿步兵机器人可实现全地形翻倒起身自救,拥有大跳上 400mm 高地的越障能力,并能快速进行小陀螺平动,鲁棒性极高;平台由 2024 赛季并联腿构型持续迭代而来。",
+      "result": "2024 步兵竞技奖国一 · 团体奖国一 / 2025 步兵竞技奖国三 · 团体奖国三 / 2026 步兵竞技奖国二 · 团体奖国一",
+      "cover": "/photos/rm-2026-series-leg-robot.webp",
+      "tags": [
+        "步兵机器人",
+        "串联腿",
+        "全地形自救",
+        "越障",
+        "小陀螺"
+      ]
+    }
+  ],
+  "practices": [
+    {
+      "id": "pr-1",
+      "name": "产品设计实践(小学期)",
+      "type": "项目制实习",
+      "location": "北京理工大学",
+      "period": "每年小学期",
+      "description": "定义产品、完成打样、面向真实用户展示。一门课的终点,是一件真实存在的东西。",
+      "cover": "/photos/course-product-4.jpg"
+    },
+    {
+      "id": "pr-2",
+      "name": "minicamp 集训营",
+      "type": "工程集训",
+      "location": "XbotPark 科创基地",
+      "period": "假期",
+      "description": "以小组为单位的高强度项目集训,与李泽湘教授和各届同学一起,把一个想法在一周内做成原型。",
+      "cover": "/photos/minicamp-24.jpg"
+    },
+    {
+      "id": "pr-3",
+      "name": "零一学院研学",
+      "type": "科研研学",
+      "location": "北京",
+      "period": "2025",
+      "description": "走进零一学院:前沿讲座、实验室参观,一次离真实科研最近的研学。",
+      "cover": "/photos/zerone-lecture.jpg"
+    },
+    {
+      "id": "pr-4",
+      "name": "CEO 面对面",
+      "type": "企业交流",
+      "location": "北京理工大学",
+      "period": "2025.01",
+      "description": "与创业者、公司创始人面对面,理解一家真实的公司如何运转。",
+      "cover": "/photos/zerone-group.jpg"
+    }
+  ],
+  "cohorts": [
+    {
+      "year": 2023,
+      "label": "23 级",
+      "expectedSize": 33,
+      "reportedAwardCount": 306,
+      "note": "33 名成员，累计 306 人次获奖。",
+      "achievements": [
+        "33 名同学,全员参与重点实验室实践与科创实践",
+        "累计获奖 306 人次：国际级 10 人次、国家级 80 人次、省部级 52 人次、校级 164 人次",
+        "2025 年全国大学生机器人大赛 ROBOCON 排球挑战赛总冠军,班级 33 人全员获得一等奖",
+        "5 人次发表 SCI 等高水平学术论文,其中 2 位同学发表 SCI 一区论文,申请 7 项国家专利",
+        "5000+ 小时志愿服务,覆盖 6 省 8 地支教,参与重大纪念活动服务保障",
+        "获评五四红旗团支部、优秀班集体等荣誉"
+      ]
+    },
+    {
+      "year": 2024,
+      "label": "24 级",
+      "expectedSize": 44,
+      "reportedAwardCount": 119,
+      "note": "44 名成员，两个学年累计 119 人次获奖。",
+      "achievements": [
+        "国际级奖项 13 人次、国家级奖项 60 人次、省部级奖项 22 人次、校级奖项 24 人次",
+        "第二十五届 ROBOCON 沙排之王赛道国家级一等奖、赛事精英奖季军、评委特别奖",
+        "第二十五届 ROBOCON 仿生足式赛道国家级一等奖与国家级三等奖"
+      ]
+    },
+    {
+      "year": 2025,
+      "label": "25 级",
+      "expectedSize": 40,
+      "reportedAwardCount": 27,
+      "note": "27 条个人荣誉与赛事经历已收录。",
+      "achievements": [
+        "已收集 15 名同学的 27 条个人荣誉及赛事经历",
+        "国家级奖项 8 项、校级奖项 15 项",
+        "特立书院第十届运动会集体总分第一"
+      ]
+    },
+    {
+      "year": 2026,
+      "label": "26 级",
+      "expectedSize": 30,
+      "note": "共 30 名同学。",
+      "achievements": [
+        "新一届成员加入双创班创新实践梯队",
+        "个人简介与班级成果资料持续补录中"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "name": "王玺淳",
+      "cohort": 2023,
+      "note": "关注机器人、数学建模与创新实践,参与九三阅兵及多项科创活动。",
+      "focus": ["机器人", "数学建模", "创新创业"]
+    },
+    { "name": "谭阳", "cohort": 2023 },
+    { "name": "刘欣宇", "cohort": 2023 },
+    { "name": "周欣楠", "cohort": 2023 },
+    { "name": "周哲昊", "cohort": 2023 },
+    { "name": "王本呈", "cohort": 2023 },
+    { "name": "阚琰博", "cohort": 2023 },
+    { "name": "周桄玉", "cohort": 2023 },
+    { "name": "马旭泓", "cohort": 2023 },
+    { "name": "迟辰立", "cohort": 2023 },
+    {
+      "name": "杨锐翔",
+      "cohort": 2023,
+      "note": "机器人方向实践者,曾任 RoboMaster 战队副队长。",
+      "focus": ["机器人本体"],
+      "achievements": [
+        { "title": "RoboMaster 2024 步兵机器人竞技奖", "detail": "个人资料填报为国家级一等奖。", "year": 2024, "status": "本人填报" },
+        { "title": "RoboMaster 2025 步兵机器人竞技奖", "detail": "个人资料填报为国家级三等奖。", "year": 2025, "status": "本人填报" },
+        { "title": "RoboMaster 2026 步兵机器人竞技奖", "detail": "个人资料填报为国家级二等奖。", "year": 2026, "status": "本人填报" }
+      ]
+    },
+    { "name": "秦承浩", "cohort": 2023 },
+    { "name": "肖云天", "cohort": 2023 },
+    { "name": "蒋毓舜", "cohort": 2023 },
+    {
+      "name": "白沐涵",
+      "cohort": 2023,
+      "note": "关注计算机视觉、博弈与机器人,有论文产出。",
+      "focus": ["计算机视觉", "博弈", "机器人"]
+    },
+    { "name": "胡晓天", "cohort": 2023 },
+    {
+      "name": "刘凯宁",
+      "cohort": 2023,
+      "note": "Kirend 创始人,探索面向北美 party 场景的智能硬件与 AI、AR 线下社交娱乐。",
+      "focus": ["智能硬件", "AI", "AR"],
+      "tags": ["Founder", "Builder"]
+    },
+    { "name": "石瑞欣", "cohort": 2023 },
+    { "name": "陈鑫磊", "cohort": 2023 },
+    {
+      "name": "陈志鸿",
+      "cohort": 2023,
+      "note": "机器人竞赛实践者,曾任 RoboMaster 战队队长。",
+      "focus": ["机器人"]
+    },
+    { "name": "卢祥云", "cohort": 2023 },
+    { "name": "索钰书", "cohort": 2023 },
+    { "name": "贾羽菲", "cohort": 2023 },
+    { "name": "孙博奕", "cohort": 2023 },
+    { "name": "谭欣妍", "cohort": 2023 },
+    { "name": "郑仪楠", "cohort": 2023 },
+    { "name": "徐永贤", "cohort": 2023 },
+    { "name": "郭喆帆", "cohort": 2023 },
+    { "name": "张博凯", "cohort": 2023 },
+    { "name": "陈晋加", "cohort": 2023 },
+    {
+      "name": "刘羽辰",
+      "cohort": 2023,
+      "note": "持续关注 embodied AI 的研究者。",
+      "focus": ["Embodied AI"],
+      "tags": ["Research"]
+    },
+    { "name": "陈勇吉", "cohort": 2023 },
+    { "name": "张馨予", "cohort": 2023 },
+    {
+      "name": "武冠男",
+      "cohort": 2024,
+      "major": "机器人工程",
+      "note": "一句话介绍",
+      "focus": ["机器人", "嵌入式"],
+      "tags": ["Robotics"]
+
+    },
+    {
+      "name": "王河欢",
+      "cohort": 2024
+    },
+    {
+      "name": "杨昊诚",
+      "cohort": 2024
+    },
+    {
+      "name": "淳冠华",
+      "cohort": 2024
+    },
+    {
+      "name": "周明泽",
+      "cohort": 2024
+    },
+    {
+      "name": "蒋子瑜",
+      "cohort": 2024
+    },
+    {
+      "name": "杨沛霖",
+      "cohort": 2024
+    },
+    {
+      "name": "王瑶程",
+      "cohort": 2024
+    },
+    {
+      "name": "杨朗",
+      "cohort": 2024
+    },
+    {
+      "name": "谭雯心",
+      "cohort": 2024
+    },
+    {
+      "name": "王玎",
+      "cohort": 2024
+    },
+    {
+      "name": "冯圣爽",
+      "cohort": 2024
+    },
+    {
+      "name": "孟珂瑶",
+      "cohort": 2024
+    },
+    {
+      "name": "陈俊珲",
+      "cohort": 2024
+    },
+    {
+      "name": "刘兵彬",
+      "cohort": 2024
+    },
+    {
+      "name": "曾姜彧",
+      "cohort": 2024
+    },
+    {
+      "name": "何雨铮",
+      "cohort": 2024
+    },
+    {
+      "name": "陈子凡",
+      "cohort": 2024
+    },
+    {
+      "name": "徐子皓",
+      "cohort": 2024
+    },
+    {
+      "name": "王正阳",
+      "cohort": 2024
+    },
+    {
+      "name": "李邦宁",
+      "cohort": 2024
+    },
+    {
+      "name": "代鹏豪",
+      "cohort": 2024
+    },
+    {
+      "name": "毛嘉宜",
+      "cohort": 2024
+    },
+    {
+      "name": "马光旭",
+      "cohort": 2024
+    },
+    {
+      "name": "余鑫宇",
+      "cohort": 2024
+    },
+    {
+      "name": "李奕潼",
+      "cohort": 2024
+    },
+    {
+      "name": "曾思仪",
+      "cohort": 2024
+    },
+    {
+      "name": "范悦庭",
+      "cohort": 2024
+    },
+    {
+      "name": "华敏懿",
+      "cohort": 2024
+    },
+    {
+      "name": "唐翊畅",
+      "cohort": 2024
+    },
+    {
+      "name": "赵英翔",
+      "cohort": 2024,
+      "note": "关注 SAR 卫星识别、智能控制与学术科技创新。",
+      "tags": [
+        "Research",
+        "Startup"
+      ],
+      "focus": [
+        "SAR 卫星识别",
+        "智能控制",
+        "学术科技创新"
+      ],
+      "achievements": [
+        {
+          "title": "SPAR: A Dual-Representation Framework for SAR Satellite Identification from Envelope Audio",
+          "detail": "ICASSP 2027 在投，Paper Number: 7153。",
+          "year": 2027,
+          "status": "在投"
+        },
+        {
+          "title": "一种新型拖挂车智能控制调度系统",
+          "detail": "专利申请号：202511567985.0。",
+          "year": 2025,
+          "status": "申请中"
+        },
+        {
+          "title": "一种基于星载 SAR 包络音频的卫星识别方法",
+          "detail": "专利申请号：202611373573.8。",
+          "year": 2026,
+          "status": "申请中"
+        }
+      ]
+    },
+    {
+      "name": "张睿祺",
+      "cohort": 2024
+    },
+    {
+      "name": "刘致远",
+      "cohort": 2024,
+      "note": "RoboMaster 战队视觉组长"
+    },
+    {
+      "name": "孙源泽",
+      "cohort": 2024
+    },
+    {
+      "name": "李诚铭",
+      "cohort": 2024
+    },
+    {
+      "name": "王竞择",
+      "cohort": 2024
+    },
+    {
+      "name": "徐昀浩",
+      "cohort": 2024
+    },
+    {
+      "name": "惠子权",
+      "cohort": 2024
+    },
+    {
+      "name": "周添阳",
+      "cohort": 2024
+    },
+    {
+      "name": "丁一萌",
+      "cohort": 2024
+    },
+    {
+      "name": "任梓萌",
+      "cohort": 2024
+    },
+    {
+      "name": "黄馨萱",
+      "cohort": 2024
+    },
+    {
+      "name": "蒋昀熹",
+      "cohort": 2024
+    },
+    {
+      "name": "刘岱松",
+      "cohort": 2024
+    },
+    {
+      "name": "胡瀚飞",
+      "cohort": 2025
+    },
+    {
+      "name": "高添秀",
+      "cohort": 2025
+    },
+    {
+      "name": "任羿兮",
+      "cohort": 2025
+    },
+    {
+      "name": "尹一凡",
+      "cohort": 2025
+    },
+    {
+      "name": "岳浩李",
+      "cohort": 2025
+    },
+    {
+      "name": "余欣阳",
+      "cohort": 2025,
+      "note": "喜欢运动,对机器人领域充满好奇。"
+    },
+    {
+      "name": "陆家源",
+      "cohort": 2025
+    },
+    {
+      "name": "陆文博",
+      "cohort": 2025
+    },
+    {
+      "name": "薛正轩",
+      "cohort": 2025
+    },
+    {
+      "name": "刘宇欣",
+      "cohort": 2025
+    },
+    {
+      "name": "董思言",
+      "cohort": 2025
+    },
+    {
+      "name": "刘林娇",
+      "cohort": 2025,
+      "note": "主要在学习硬件和电控,欢迎交流。",
+      "focus": ["硬件", "电控"],
+      "tags": ["阳光开朗", "乐于学习"]
+    },
+    {
+      "name": "黄博",
+      "cohort": 2025
+    },
+    {
+      "name": "文凯艺",
+      "cohort": 2025
+    },
+    {
+      "name": "康家浩",
+      "cohort": 2025
+    },
+    {
+      "name": "邹昆霖",
+      "cohort": 2025
+    },
+    {
+      "name": "王科蒙",
+      "cohort": 2025
+    },
+    {
+      "name": "俞李航",
+      "cohort": 2025
+    },
+    {
+      "name": "杜思奇",
+      "cohort": 2025
+    },
+    {
+      "name": "孙妍萌",
+      "cohort": 2025
+    },
+    {
+      "name": "李豪杰",
+      "cohort": 2025
+    },
+    {
+      "name": "翟文治",
+      "cohort": 2025
+    },
+    {
+      "name": "肖成森",
+      "cohort": 2025
+    },
+    {
+      "name": "甘俊洁",
+      "cohort": 2025
+    },
+    {
+      "name": "吴宇昕",
+      "cohort": 2025
+    },
+    {
+      "name": "谢欣然",
+      "cohort": 2025
+    },
+    {
+      "name": "丁上智",
+      "cohort": 2025,
+      "note": "热爱思考,勤于探索,勇于创新,兴趣广泛,希望和同学们共同成长。",
+      "focus": ["具身智能"]
+    },
+    {
+      "name": "何翊戈",
+      "cohort": 2025
+    },
+    {
+      "name": "鄢茗予",
+      "cohort": 2025
+    },
+    {
+      "name": "黄鹭洋",
+      "cohort": 2025
+    },
+    {
+      "name": "张晋恒",
+      "cohort": 2025,
+      "note": "一个有趣的人。",
+      "tags": ["Research"],
+      "achievements": [
+        { "title": "本科生二等奖学金", "detail": "个人资料填报：大一上、下学期均获二等奖学金。", "status": "本人填报" }
+      ]
+    },
+    {
+      "name": "喻恩达",
+      "cohort": 2025,
+      "note": "开展过运控、视觉方面工作,努力实现全栈。",
+      "focus": ["视觉", "运控"]
+    },
+    {
+      "name": "李鑫",
+      "cohort": 2025
+    },
+    {
+      "name": "唐子涵",
+      "cohort": 2025
+    },
+    {
+      "name": "陈思静",
+      "cohort": 2025
+    },
+    {
+      "name": "王烁",
+      "cohort": 2025
+    },
+    {
+      "name": "潘炫宇",
+      "cohort": 2025
+    },
+    {
+      "name": "胡鑫科",
+      "cohort": 2025
+    },
+    {
+      "name": "李哲",
+      "cohort": 2025
+    },
+    {
+      "name": "郭慧颖",
+      "cohort": 2025
+    },
+    {
+      "name": "赵世同",
+      "cohort": 2026
+    },
+    {
+      "name": "李想",
+      "cohort": 2026,
+      "note": "一个不想平庸的人。"
+    },
+    {
+      "name": "李佳徽",
+      "cohort": 2026
+    },
+    {
+      "name": "杨书赫",
+      "cohort": 2026,
+      "note": "学习中。",
+      "tags": ["不磨灭任何可能性"]
+    },
+    {
+      "name": "张铭睿",
+      "cohort": 2026
+    },
+    {
+      "name": "余妙兰",
+      "cohort": 2026,
+      "note": "我生来便有分量,半是刀锋,半是丝柔。",
+      "tags": ["创业"]
+    },
+    {
+      "name": "任昌鑫",
+      "cohort": 2026,
+      "note": "情绪稳定,生活活泼,工作认真。"
+    },
+    {
+      "name": "史苏",
+      "cohort": 2026,
+      "note": "大家好。"
+    },
+    {
+      "name": "林圣涞",
+      "cohort": 2026
+    },
+    {
+      "name": "王梓郦",
+      "cohort": 2026
+    },
+    {
+      "name": "江武恒",
+      "cohort": 2026
+    },
+    {
+      "name": "陶俊达",
+      "cohort": 2026,
+      "note": "与天争,与地争,争一口气。"
+    },
+    {
+      "name": "张靖军",
+      "cohort": 2026,
+      "note": "来自山西太原,热爱机器人,喜欢 F1,热爱实践。",
+      "tags": ["学习为重"]
+    },
+    {
+      "name": "李珏熙",
+      "cohort": 2026
+    },
+    {
+      "name": "陈璟瑶",
+      "cohort": 2026
+    },
+    {
+      "name": "范怡豪",
+      "cohort": 2026
+    },
+    {
+      "name": "朱文熙",
+      "cohort": 2026
+    },
+    {
+      "name": "冀昀",
+      "cohort": 2026
+    },
+    {
+      "name": "孙姝玥",
+      "cohort": 2026,
+      "note": "一个充满生命力的人。",
+      "focus": ["机器人"],
+      "tags": ["但行好事,不问吉凶"]
+    },
+    {
+      "name": "任牧云",
+      "cohort": 2026
+    },
+    {
+      "name": "付童鑫",
+      "cohort": 2026
+    },
+    {
+      "name": "史雅祺",
+      "cohort": 2026
+    },
+    {
+      "name": "吴尚轩",
+      "cohort": 2026,
+      "note": "喜欢尝试,思维跳跃,乐于助人。",
+      "tags": ["以信待人,以义取利"]
+    },
+    {
+      "name": "苗程俊",
+      "cohort": 2026
+    },
+    {
+      "name": "谭斯友",
+      "cohort": 2026,
+      "note": "幽默且情绪稳定的人。"
+    },
+    {
+      "name": "李明旭",
+      "cohort": 2026
+    },
+    {
+      "name": "崔志超",
+      "cohort": 2026,
+      "note": "相信在未来我们能携手创造更多可能。"
+    },
+    {
+      "name": "裘昊卫",
+      "cohort": 2026
+    },
+    {
+      "name": "张锦彬",
+      "cohort": 2026
+    },
+    {
+      "name": "夏鸿飞",
+      "cohort": 2026
+    }
+  ]
+}

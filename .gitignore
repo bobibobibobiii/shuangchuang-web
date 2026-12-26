@@ -1,0 +1,29 @@
+node_modules/
+.next/
+.vercel/
+.env
+.env.local
+.env.*.local
+data/
+*.log
+
+.vercel
+.env*
+
+# Local build output and tool caches
+out/
+.next/
+.vercel/
+.wrangler/
+.edgeone/
+.opencode/
+.gallery-tmp/
+tmp/
+
+# Local environment and TypeScript cache
+.env*
+!.env.example
+*.tsbuildinfo
+
+# Generated deployment archive
+deploy/out.zip
