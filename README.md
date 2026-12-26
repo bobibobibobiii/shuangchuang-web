@@ -37,8 +37,8 @@ npm run build
 
 原始 `assets/` 仅被读取，从未移动、删除或覆盖。需在用户新增资料或更新授权后刷新审计时，运行：
 
-```powershell
-& 'C:\Users\30860\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe' scripts\content-audit.py --resume --refresh
+```sh
+python scripts/content-audit.py --resume --refresh
 ```
 
 ## 发布前检查

@@ -16,14 +16,14 @@
 
 在项目根目录运行：
 
-```powershell
-& 'C:\Users\30860\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe' scripts\content-audit.py
+```sh
+python scripts/content-audit.py
 ```
 
 脚本会在发现已有 `audit/` 时停止，以避免覆盖。已明确授权变更或资料更新时，使用：
 
-```powershell
-& 'C:\Users\30860\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe' scripts\content-audit.py --resume --refresh
+```sh
+python scripts/content-audit.py --resume --refresh
 ```
 
 源文件保持不动；脚本只新增或刷新本目录的审计产物。
